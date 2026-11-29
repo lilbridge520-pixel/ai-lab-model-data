@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-11-28T02:01:49.533Z",
+  "lastRunAt": "2026-11-29T00:41:39.440Z",
   "sourceHashes": {
-    "qwen-pricing": "4f5d9edbff6e1ea54a4b96cde8401e93778f9c86118b204049d50ad9d6fc8679",
+    "qwen-pricing": "e72cf7929148942a781b3bff5120a2b9f794627d6964e7a264b88ca8a1d70b67",
     "deepseek-pricing": "16bfd0e0bba2faa72b305d156bfc707a7a4676d67f104d57b4930940c75fb689",
-    "doubao-pricing": "c875a5bb3a9e302eff223d3c8a3c8dd04f3ca1578c519a9c020ebb824a183c73",
+    "doubao-pricing": "ca140317a7c29e80d3f68428a8528316dd1453b5f8dc6fb8cd59465a5f7aacfa",
     "glm-pricing": "8d8a0c0ba897316b204ef8765ea794b3eb656c6c2825a06df284b21ad1b1e5b4",
     "kimi-models-pricing": "d0f074de12508ba4734cefaabfa0b120ad30050edc137f42fe90f6ae3dee70f7",
-    "minimax-pricing": "8f57fbeb08aa96d65d9e699f343ca50d174093b92762beb2fa3d6a34ee5894f6",
+    "minimax-pricing": "1bb8fc902e9140cb2db94326303894c4da477a1997c9791d02dd123c6d353b7a",
     "baidu-qianfan-pricing": "68098ef2dd3525fc02e451aa7ab7fa696a98572409241e06c3efeccede861883",
-    "tencent-hunyuan-pricing": "9e5343db29666516a627767957cd86664de1b45fa3b2d8754506d11cb122975f"
+    "tencent-hunyuan-pricing": "7fa2441c6e830a0374fce39cc1b8ed7134d0638f4bc694abecfdae761b8e532f"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
@@ -110,27 +110,7 @@
       "deepseek-v4-flash",
       "deepseek-v4-flash-vision-exp"
     ],
-    "doubao-pricing": [
-      "doubao-seed-evolving",
-      "doubao-seed-2.1-pro",
-      "doubao-seed-2.1-lite",
-      "doubao-seed-2.1-turbo",
-      "doubao-seed-2.0-pro",
-      "doubao-seed-2.0-lite",
-      "doubao-seed-2.0-mini",
-      "doubao-seed-character",
-      "doubao-seed-translation",
-      "doubao-seedream-5-5",
-      "doubao-seedream-5-0-pro",
-      "doubao-seedream-5-0-flash",
-      "doubao-seedream-4-0",
-      "doubao-seed3d-2.0",
-      "doubao-embedding-vision",
-      "Doubao-embedding",
-      "Doubao-embedding-large",
-      "Doubao-embedding-vision-text",
-      "Doubao-embedding-vision-image"
-    ],
+    "doubao-pricing": [],
     "glm-pricing": [],
     "kimi-models-pricing": [],
     "minimax-pricing": [],
