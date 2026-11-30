@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-11-29T00:41:39.440Z",
+  "lastRunAt": "2026-11-30T01:25:48.184Z",
   "sourceHashes": {
-    "qwen-pricing": "e72cf7929148942a781b3bff5120a2b9f794627d6964e7a264b88ca8a1d70b67",
+    "qwen-pricing": "d08ec79eab4bff9f3c8a5fa6331e024985e0debc0a68ac74c115be8d34063d15",
     "deepseek-pricing": "16bfd0e0bba2faa72b305d156bfc707a7a4676d67f104d57b4930940c75fb689",
-    "doubao-pricing": "ca140317a7c29e80d3f68428a8528316dd1453b5f8dc6fb8cd59465a5f7aacfa",
+    "doubao-pricing": "dc762831d189815b12b652eefac38c4131ca08fd8b8a75f752c84542fa1ff568",
     "glm-pricing": "8d8a0c0ba897316b204ef8765ea794b3eb656c6c2825a06df284b21ad1b1e5b4",
     "kimi-models-pricing": "d0f074de12508ba4734cefaabfa0b120ad30050edc137f42fe90f6ae3dee70f7",
     "minimax-pricing": "1bb8fc902e9140cb2db94326303894c4da477a1997c9791d02dd123c6d353b7a",
     "baidu-qianfan-pricing": "68098ef2dd3525fc02e451aa7ab7fa696a98572409241e06c3efeccede861883",
-    "tencent-hunyuan-pricing": "7fa2441c6e830a0374fce39cc1b8ed7134d0638f4bc694abecfdae761b8e532f"
+    "tencent-hunyuan-pricing": "b58eeb5538abd4cf675f264b38ff1b0448d9d025d4e685786a7a746c3ce2aa4b"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
@@ -110,7 +110,27 @@
       "deepseek-v4-flash",
       "deepseek-v4-flash-vision-exp"
     ],
-    "doubao-pricing": [],
+    "doubao-pricing": [
+      "doubao-seed-evolving",
+      "doubao-seed-2.1-pro",
+      "doubao-seed-2.1-lite",
+      "doubao-seed-2.1-turbo",
+      "doubao-seed-2.0-pro",
+      "doubao-seed-2.0-lite",
+      "doubao-seed-2.0-mini",
+      "doubao-seed-character",
+      "doubao-seed-translation",
+      "doubao-seedream-5-5",
+      "doubao-seedream-5-0-pro",
+      "doubao-seedream-5-0-flash",
+      "doubao-seedream-4-0",
+      "doubao-seed3d-2.0",
+      "doubao-embedding-vision",
+      "Doubao-embedding",
+      "Doubao-embedding-large",
+      "Doubao-embedding-vision-text",
+      "Doubao-embedding-vision-image"
+    ],
     "glm-pricing": [],
     "kimi-models-pricing": [],
     "minimax-pricing": [],
