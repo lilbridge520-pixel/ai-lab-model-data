@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-11-30T01:25:48.184Z",
+  "lastRunAt": "2026-12-01T08:59:08.443Z",
   "sourceHashes": {
-    "qwen-pricing": "d08ec79eab4bff9f3c8a5fa6331e024985e0debc0a68ac74c115be8d34063d15",
+    "qwen-pricing": "60ad085c686fd9ad214422d7223d51300888d57caec9791ea7d775ecb890f93a",
     "deepseek-pricing": "16bfd0e0bba2faa72b305d156bfc707a7a4676d67f104d57b4930940c75fb689",
-    "doubao-pricing": "dc762831d189815b12b652eefac38c4131ca08fd8b8a75f752c84542fa1ff568",
-    "glm-pricing": "8d8a0c0ba897316b204ef8765ea794b3eb656c6c2825a06df284b21ad1b1e5b4",
-    "kimi-models-pricing": "d0f074de12508ba4734cefaabfa0b120ad30050edc137f42fe90f6ae3dee70f7",
-    "minimax-pricing": "1bb8fc902e9140cb2db94326303894c4da477a1997c9791d02dd123c6d353b7a",
-    "baidu-qianfan-pricing": "68098ef2dd3525fc02e451aa7ab7fa696a98572409241e06c3efeccede861883",
-    "tencent-hunyuan-pricing": "b58eeb5538abd4cf675f264b38ff1b0448d9d025d4e685786a7a746c3ce2aa4b"
+    "doubao-pricing": "e6b545657ad7b19b492c3b0fada2ba09ffeb0416e2cf90eac47a02c910209bca",
+    "glm-pricing": "3ae397b2f3c6e526e889da12bff4c3f5ab09ad6227782144e125ecd2b2798502",
+    "kimi-models-pricing": "d21ed256e59cedb2f4494f0beb3c1a6042ae448b0afa46cbca20cdcc1af3e1e0",
+    "minimax-pricing": "b1c47c35f0eeac34083a85b4dbdeea193de4a53cedb621e5933eed1bdf1c765e",
+    "baidu-qianfan-pricing": "c82a7fc84e6fa8382b72e3637a53bc9396a758517719254476df40b68615c8e7",
+    "tencent-hunyuan-pricing": "06ed8e4013f23741412aa53bf6d0e623d37530fb7da1df0c74c44c7e7688f3b0"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
