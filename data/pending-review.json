@@ -1,10 +1,101 @@
 {
-  "generatedAt": "2026-12-05T01:52:58.774Z",
+  "generatedAt": "2026-12-06T01:00:02.092Z",
   "pending": [
     {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedance-2.5",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedance-2.0",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedance",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedream-5.5",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedream-5.0",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedream",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seed-Audio-1.5",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedance-2.5-flash",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedance-2.0-fast",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedance-2.0-mini",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedream-5.0-pro",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedream-5.0-flash",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
+      "type": "new-model-candidate",
+      "provider": "火山引擎·豆包",
+      "modelId": "Doubao-Seedream-4.0",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "reason": "官方页面出现目录中尚未收录的型号标识；需核验 API 可用性、地区和完整费率后才能加入计算器。"
+    },
+    {
       "type": "source-changed-needs-parser",
-      "provider": "智谱 AI · GLM",
-      "source": "https://open.bigmodel.cn/pricing",
+      "provider": "火山引擎·豆包",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
       "reason": "官方源内容发生变化；此来源暂无无歧义费率解析器，保留旧价并等待人工核验。"
     },
     {
@@ -15,11 +106,6 @@
     }
   ],
   "failures": [
-    {
-      "provider": "火山引擎·豆包",
-      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
-      "error": "fetch failed"
-    },
     {
       "provider": "月之暗面·Kimi",
       "source": "https://platform.kimi.com/",

@@ -1,13 +1,14 @@
 {
-  "lastRunAt": "2026-12-05T01:53:19.841Z",
+  "lastRunAt": "2026-12-06T01:00:12.864Z",
   "sourceHashes": {
-    "qwen-pricing": "7c5cf53435f9fee51a0adc201fc188cb3a60136628070d2819d24d29ef16796f",
+    "qwen-pricing": "4ddd349cddf81a5acc2694d3b648af24f4cbd5e4ff8949bffbfdec082cd2e517",
     "deepseek-pricing": "16bfd0e0bba2faa72b305d156bfc707a7a4676d67f104d57b4930940c75fb689",
+    "doubao-pricing": "86fab473c5d74d22021cf2cca8a776247a005a531fcc194a04deb03153297765",
     "glm-pricing": "7e4e127e78e47c60c74c185352724dcc90121d81d8a573274cf39bffccb5d471",
-    "kimi-models-pricing": "d4c7641e561386404ddb7c8ff7f3b43b7cdad9fb3cc0bf7ac00dc971b7934f15",
-    "minimax-pricing": "a79b426791f26f33f8ead56551ca706106048fec338f1724e71ed80e7ea73e13",
+    "kimi-models-pricing": "58b35caf80a9002f92c96cd68117c80feef99bcd8ef75507efef52d1f46fc9c7",
+    "minimax-pricing": "857a1a936c103209bbea5db0a4a41c8d32a98570909e108f02753c9571c983dc",
     "baidu-qianfan-pricing": "a918e17bf9c5aa782f5a2bc99cbd68bdbd005bcf2c7d29c08aabd25061397fff",
-    "tencent-hunyuan-pricing": "7c04c31a46f18f5f53337e13771bcbd3be5e5fa574bc1d9bffb6542bf6fe9199"
+    "tencent-hunyuan-pricing": "b0ae2b0d329a377762de317302a0254455042d0d5fba6435f42527bf071fa38d"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
@@ -110,26 +111,34 @@
       "deepseek-v4-flash-vision-exp"
     ],
     "doubao-pricing": [
-      "doubao-seed-evolving",
-      "doubao-seed-2.1-pro",
-      "doubao-seed-2.1-lite",
-      "doubao-seed-2.1-turbo",
-      "doubao-seed-2.0-pro",
-      "doubao-seed-2.0-lite",
-      "doubao-seed-2.0-mini",
-      "doubao-seed-character",
-      "doubao-seed-translation",
-      "doubao-seedream-5-5",
-      "doubao-seedream-5-0-pro",
-      "doubao-seedream-5-0-flash",
-      "doubao-seedream-4-0",
-      "doubao-seed-audio-1-5",
-      "doubao-seed3d-2.0",
-      "doubao-embedding-vision",
-      "Doubao-embedding",
-      "Doubao-embedding-large",
-      "Doubao-embedding-vision-text",
-      "Doubao-embedding-vision-image"
+      "Doubao-Seed-Evolving",
+      "Doubao-Seedance-2.5",
+      "Doubao-Seedance-2.0",
+      "Doubao-Seedance",
+      "Doubao-Seedream-5.5",
+      "Doubao-Seedream-5.0",
+      "Doubao-Seedream",
+      "Doubao-Seed-Audio-1.5",
+      "Doubao-Seed-2.1-pro",
+      "Doubao-Seed-2.1-lite",
+      "Doubao-Seed-2.1-turbo",
+      "Doubao-Seed-2.0-pro",
+      "Doubao-Seed-2.0-lite",
+      "Doubao-Seed-2.0-mini",
+      "Doubao-Seed-Character",
+      "Doubao-Seed-Translation",
+      "Doubao-Seedance-2.5-flash",
+      "Doubao-Seedance-2.0-fast",
+      "Doubao-Seedance-2.0-mini",
+      "Doubao-Seedream-5.0-pro",
+      "Doubao-Seedream-5.0-flash",
+      "Doubao-Seedream-4.0",
+      "Doubao-Seed3D-2.0",
+      "Doubao-Embedding-Vision",
+      "Doubao-Embedding",
+      "Doubao-Embedding-Large",
+      "Doubao-Embedding-Vision-Text",
+      "Doubao-Embedding-Vision-Image"
     ],
     "glm-pricing": [],
     "kimi-models-pricing": [],
@@ -157,11 +166,6 @@
     ]
   },
   "failures": [
-    {
-      "provider": "火山引擎·豆包",
-      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
-      "error": "fetch failed"
-    },
     {
       "provider": "月之暗面·Kimi",
       "source": "https://platform.kimi.com/",
