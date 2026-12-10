@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-09T04:08:55.870Z",
+  "lastRunAt": "2026-12-10T08:20:59.499Z",
   "sourceHashes": {
-    "qwen-pricing": "d0f93f8f0e86a7147687f53d0913f1d1079b9b8b30ed43e3033206a8b1210eca",
+    "qwen-pricing": "8c495671fa0c1d9ffe76efe687addea445efef9a6c18e8f8f6799467432d5bb6",
     "deepseek-pricing": "16bfd0e0bba2faa72b305d156bfc707a7a4676d67f104d57b4930940c75fb689",
-    "doubao-pricing": "4744fcde5e03d78223ac6dd14706db88c93f01031055cb1118cce951eb86544e",
-    "glm-pricing": "7b7003514bf535f56aa87b4ab796704a5c4bf3fc61bcabc8a70bd57e60df4128",
-    "kimi-models-pricing": "9945a6892bbf5ab28678dca435c83daef9e4883c0b0959859f6fdf6952f88165",
-    "minimax-pricing": "26937825f18a71c3cb8361dd8fe374e8bbc50842a3a20b9ad43b11f8ddbe182f",
+    "doubao-pricing": "449b76f2e76661eb95f121a0db4c012f6f3cc11d418f95aff6caf5f5dca40c4a",
+    "glm-pricing": "f154832065ce53100b2eb7b089f70228aa9ec67b468bce1f2f7f539a2a20935b",
+    "kimi-models-pricing": "50ddc3e8ffd84c65eacc1bfd6a183b084ab6d1db782710e208ee7301fb5c255d",
+    "minimax-pricing": "5a2d459af95634b2bdfe5e2bb0a2ca05a16f3d7f9d7ed552a9e5631efd0e6f04",
     "baidu-qianfan-pricing": "8eca4be632da92271a2f0ee45e8de7adcee11b7b0f842e0194117de7f296095d",
-    "tencent-hunyuan-pricing": "1e3c4ba064c106fc04c4fec6f2c9e12fcccf4bacbb6f7245387e87c79e15bb76"
+    "tencent-hunyuan-pricing": "d03568f4d94b3c8dc3a155391e54c3540056eb1a5c3336a49968581a7f03e980"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
@@ -118,7 +118,26 @@
       "Doubao-Seedance",
       "Doubao-Seedream-5.5",
       "Doubao-Seedream-5.0",
-      "Doubao-Seedream"
+      "Doubao-Seedream",
+      "Doubao-Seed-Evolving",
+      "Doubao-Seed-2.1-pro",
+      "Doubao-Seed-2.1-lite",
+      "Doubao-Seed-2.1-turbo",
+      "Doubao-Seed-2.0-pro",
+      "Doubao-Seed-2.0-lite",
+      "Doubao-Seed-2.0-mini",
+      "Doubao-Seed-Character",
+      "Doubao-Seed-Translation",
+      "Doubao-Seedream-5.0-pro",
+      "Doubao-Seedream-5.0-flash",
+      "Doubao-Seedream-4.0",
+      "Doubao-Seed-Audio-1.5",
+      "Doubao-Seed3D-2.0",
+      "Doubao-Embedding-Vision",
+      "Doubao-Embedding",
+      "Doubao-Embedding-Large",
+      "Doubao-Embedding-Vision-Text",
+      "Doubao-Embedding-Vision-Image"
     ],
     "glm-pricing": [],
     "kimi-models-pricing": [],
