@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:20:45.708Z",
-  "lastSuccessfulSyncAt": "2026-12-10T08:20:45.708Z",
+  "generatedAt": "2026-12-11T09:46:15.981Z",
+  "lastSuccessfulSyncAt": "2026-12-11T09:46:15.981Z",
   "sources": [
     "https://developers.openai.com/api/docs/pricing",
     "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -426,6 +426,6 @@
       "月之暗面·Kimi",
       "百度·文心"
     ],
-    "pendingReviewCount": 22
+    "pendingReviewCount": 2
   }
 }
