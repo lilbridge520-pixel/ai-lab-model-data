@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-14T08:38:00.394Z",
+  "lastRunAt": "2026-12-15T14:42:15.368Z",
   "sourceHashes": {
-    "qwen-pricing": "60391a2aa3560eb2637ef7939617a36cc1137709db7a10e18cbcba1654b3c0a3",
-    "deepseek-pricing": "16bfd0e0bba2faa72b305d156bfc707a7a4676d67f104d57b4930940c75fb689",
-    "doubao-pricing": "79d1208105228ac2785e2614b7c791d84b7e17d3604afca2e51ab52235bbfa1b",
-    "glm-pricing": "8a224f6ea449581c12fd7c6eff92693bb3a427cd236e1b67992c1c80d9f17d1a",
-    "kimi-models-pricing": "0cebb266cc7211f1281e3bb164de5a9b2611571f7a22d3168e542f59e26768fc",
+    "qwen-pricing": "e92076f7592613010a695390650ad5157524ca6efe1dc82002bd74da53eea367",
+    "deepseek-pricing": "07a0c5a959ff8c7e9f649c596964a02e03ecb9b45b7d682fcc77957406099b78",
+    "doubao-pricing": "471cc65f5f6de6349347329cdb7a6791bbae8af3e23c5c1ab31b383e6a0e90c0",
+    "glm-pricing": "29a59ecc5888d2bfa678e3a749f16004a840399f4a80ef067af77866b7c98b5b",
+    "kimi-models-pricing": "4a53d7ca376ea56f4eafe631bed93dd134ec5259c6e8f118487e215689a256db",
     "minimax-pricing": "c57f2bdb27216788ffdea0d095d65b60493307b40ca94cc29dde32dc19a80f30",
-    "baidu-qianfan-pricing": "540ad794da742fee82ded3e62ad181ca07617910c1028e8e3f1ee06d87194188",
-    "tencent-hunyuan-pricing": "c61d48e859fdd004f8154a76218b5b8d37ccc27dbaa967e1b6025ad363918496"
+    "baidu-qianfan-pricing": "05b78eb33e06261264f8572e936d6a44484eea2926d4232da9cd57369bc61180",
+    "tencent-hunyuan-pricing": "388b78fcea8e1e1a3ec93e7ffd3f2697073a518b3964bd184bc43a1881e14f76"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
@@ -107,7 +107,7 @@
     "deepseek-pricing": [
       "deepseek-flash",
       "deepseek-v4-pro",
-      "DeepSeek-V4.1-Flash-1017",
+      "DeepSeek-V4.1-Flash-1214",
       "DeepSeek-V4-Pro-0813",
       "deepseek-v4-flash",
       "deepseek-v4-flash-vision-exp"
@@ -119,6 +119,7 @@
       "Doubao-Seedream-5.5",
       "Doubao-Seedream-5.0",
       "Doubao-Seedream",
+      "Doubao-Seed-World-1.0",
       "Doubao-Seed-Evolving",
       "Doubao-Seed-2.1-pro",
       "Doubao-Seed-2.1-lite",
