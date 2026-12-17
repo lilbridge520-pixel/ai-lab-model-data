@@ -1,14 +1,13 @@
 {
-  "lastRunAt": "2026-12-17T00:57:57.151Z",
+  "lastRunAt": "2026-12-17T22:52:44.029Z",
   "sourceHashes": {
-    "qwen-pricing": "c96d7278df62e9a9e129d7988cd96bd9280b172f4717b875d9cbac048c52612b",
-    "deepseek-pricing": "33b803c03cc7b317bde2f00086cac0509d805c0c9f21bcf758bf49546cb3755c",
-    "doubao-pricing": "30e49ee9816bddbd6d6509d54ce0c63c643aa9c005e0238862552baf4289985c",
-    "glm-pricing": "4e5788d30e8a49c5e8ec59bcfc4439ad953b00749708ae0b0c9e815b956f269c",
-    "kimi-models-pricing": "3bb4da92bc592eaf0613bd5aa22701a1ccad66b7f12e0810be5ff474929980a3",
+    "qwen-pricing": "f7a4aec7c97762a97579aff6cd70f0518df37c22cf647d7baaae867b7a39f496",
+    "deepseek-pricing": "c6d16c2e547d00dd07afa29ec566e606829c0b89e0667f587529324d36bb9b7b",
+    "glm-pricing": "a0a8363427f8628adb6cd33acb3e861ee36dff92c02645e6fa48be54616e975c",
+    "kimi-models-pricing": "ef8a5729e5250347f5ad019a94041f1c966a6a1f21cf9b41eb51d894adaf91d7",
     "minimax-pricing": "fa78429d370c02416593ffc8300c299157f612c7436cce33636e7b41423ee643",
-    "baidu-qianfan-pricing": "05b78eb33e06261264f8572e936d6a44484eea2926d4232da9cd57369bc61180",
-    "tencent-hunyuan-pricing": "146efa7a0734016d8b297fa5f18fb1bce8dfd023132092fc98c4e426c14d8f19"
+    "baidu-qianfan-pricing": "cf49b9d31b48a640d8e1d0b4e0cc7cb3ea3392d8cf9da22a0f1c7ff47318e273",
+    "tencent-hunyuan-pricing": "914d7dce6ac37b87ba17aa9daebfa79e2d923820798d00f671ef4885aa5089d6"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
@@ -171,6 +170,11 @@
     ]
   },
   "failures": [
+    {
+      "provider": "火山引擎·豆包",
+      "source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "error": "fetch failed"
+    },
     {
       "provider": "月之暗面·Kimi",
       "source": "https://platform.kimi.com/",
