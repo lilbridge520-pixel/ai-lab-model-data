@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:52:10.180Z",
-  "lastSuccessfulSyncAt": "2026-12-18T22:52:10.180Z",
+  "generatedAt": "2026-12-19T22:16:21.356Z",
+  "lastSuccessfulSyncAt": "2026-12-19T22:16:21.356Z",
   "sources": [
     "https://developers.openai.com/api/docs/pricing",
     "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -427,6 +427,6 @@
       "百度·文心",
       "腾讯·混元"
     ],
-    "pendingReviewCount": 3
+    "pendingReviewCount": 26
   }
 }
