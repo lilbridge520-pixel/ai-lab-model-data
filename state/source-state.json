@@ -1,13 +1,14 @@
 {
-  "lastRunAt": "2026-12-19T22:16:36.074Z",
+  "lastRunAt": "2026-12-20T22:32:16.171Z",
   "sourceHashes": {
-    "qwen-pricing": "3f01a1b3cb89841931f61cb2cc48ad8e867a619b3b3b602918192af53e762fa0",
+    "qwen-pricing": "c056bf68c34beccf4d7aa9327d34d232f0392eb34dcfb4338f6974d8fb9a042e",
     "deepseek-pricing": "c6d16c2e547d00dd07afa29ec566e606829c0b89e0667f587529324d36bb9b7b",
-    "doubao-pricing": "5791b6efdcf1c16b54d0e7c80a420e8982a7a384966a6656bb0e33de76cb0130",
+    "doubao-pricing": "fd65ee1c5f7d3a7e2c374816f56f52a7f4567246e9021999fec48cca737587cb",
     "glm-pricing": "0462b23e044e87b265c6d9e899e5d219e7925f80dcc24d338c46a02abf0e8666",
-    "kimi-models-pricing": "ae19d640511de94d1a98997851d1fb81b9e6ddbd0f4d9ef2d2bfa39e4033e84b",
+    "kimi-models-pricing": "6fbd43dae45ce3eaa1866b2f81c9de10da881569c2f0418999cc243d721ea3f7",
     "minimax-pricing": "fa78429d370c02416593ffc8300c299157f612c7436cce33636e7b41423ee643",
-    "tencent-hunyuan-pricing": "b8038dc5b822e158a023cb15633ddc4e68edf2777737c14b3f37abeee3b8dfd8"
+    "baidu-qianfan-pricing": "cf49b9d31b48a640d8e1d0b4e0cc7cb3ea3392d8cf9da22a0f1c7ff47318e273",
+    "tencent-hunyuan-pricing": "6d78d86e45f97853c68cb2836860ab3650f4d5c9ca634157f4763b9ca3a84dfd"
   },
   "discoveredModelIds": {
     "qwen-pricing": [
@@ -119,32 +120,7 @@
       "Doubao-Seedream-5.5",
       "Doubao-Seedream-5.0",
       "Doubao-Seedream",
-      "Doubao-Seed-World-1.0",
-      "Doubao-Seed-Evolving",
-      "Doubao-Seed-2.2-turbo",
-      "Doubao-Seed-2.1-pro",
-      "Doubao-Seed-2.1-lite",
-      "Doubao-Seed-2.1-turbo",
-      "Doubao-Seed-2.0-pro",
-      "Doubao-Seed-2.0-lite",
-      "Doubao-Seed-2.0-mini",
-      "Doubao-Seed-Character",
-      "Doubao-Seed-Translation",
-      "Doubao-Seedance-2.x",
-      "Doubao-Seedance-2.6-flash",
-      "Doubao-Seedance-2.5-flash",
-      "Doubao-Seedance-2.0-fast",
-      "Doubao-Seedance-2.0-mini",
-      "Doubao-Seedream-5.0-pro",
-      "Doubao-Seedream-5.0-flash",
-      "Doubao-Seedream-4.0",
-      "Doubao-Seed-Audio-1.5",
-      "Doubao-Seed3D-2.0",
-      "Doubao-Embedding-Vision",
-      "Doubao-Embedding",
-      "Doubao-Embedding-Large",
-      "Doubao-Embedding-Vision-Text",
-      "Doubao-Embedding-Vision-Image"
+      "Doubao-Seed-World-1.0"
     ],
     "glm-pricing": [],
     "kimi-models-pricing": [],
@@ -180,7 +156,7 @@
     {
       "provider": "百度·文心",
       "source": "https://cloud.baidu.com/product-s/qianfan_home",
-      "error": "fetch failed"
+      "error": "官方页面未找到预期 API 模型 ID"
     },
     {
       "provider": "腾讯·混元",
